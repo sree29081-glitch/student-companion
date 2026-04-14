@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>📊 Dashboard</h1>
+
+<div class="container">
+
+    <p id="date"></p>
+
+    <h2>📝 Task Manager</h2>
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <button onclick="addTask()">Add</button>
+
+    <ul id="taskList"></ul>
+
+    <h3>📊 Progress</h3>
+    <div class="progressBox">
+        <div id="progressBar"></div>
+    </div>
+
+    <h2>⏱️ Focus Timer</h2>
+    <p id="timer">25:00</p>
+
+    <button onclick="startTimer()">Start</button>
+    <button onclick="resetTimer()">Reset</button>
+
+    <br><br>
+
+    <a href="home.html"><button>Home</button></a>
+    <a href="about.html"><button>About</button></a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
